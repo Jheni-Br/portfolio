@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Jhenifer Brito</title>
+    
+    <!-- LINK PARA O ARQUIVO CSS EXTERNO -->
+    <link rel="stylesheet" href="css\style.css">
+    
+</head>
+<body>
+
+    <!-- Cabeçalho e Menu de Navegação -->
+
+    <header class="cabecalho">
+        <div class="container-menu">
+            <a href="#sobre" class="logo">Bem vindo(a)</a>
+            
+            <!-- Botão para dispositivos móveis -->
+            <button class="btn-menu-mobile" id="btn-menu-mobile">
+                &#9776;
+            </button>
+            
+            <nav>
+                <ul class="menu-nav" id="menu-nav">
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Botão para alternar o tema (Claro/Escuro) -->
+            <button class="btn-tema" id="btn-tema">
+                <span id="icone-tema">&#9728;</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal - Seções -->
+
+    <main>
+        
+        <!-- Seção Sobre Mim -->
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <div class="card perfil">
+                <img src="images\Logo.png" alt="Foto de Perfil" class="foto-perfil">
+                <div>
+                    <h3>Jhenifer Brito</h3>
+                    <p>Técnica em Informática em transição de carreira para área de Dados.</p>
+                    <br>
+                    <p><strong>Curiosidade:</strong> Gosto de resolver problemas dos variados tipos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao">
+            <h2>Formação e Idiomas</h2>
+            <div class="timeline">
+                
+                <!-- Curso 1 -->
+                <div class="periodo-formacao right card">
+                    <h4>Tecnologia em Ciência de Dados</h4>
+                    <p><strong>Instituição:</strong> UNINTER (abr/2025 - out/2027)</p>
+                    <p>Estou aprendendo desde a preparação até as análises mais complexas dos dados.</p>
+                </div>
+                
+                <!-- Curso 2 -->
+                <div class="periodo-formacao left card">
+                    <h4>Técnico em Informática</h4>
+                    <p><strong>Instituição:</strong> ETEC (jun/2010 - dez/2011)</p>
+                    <p>Aprendizado dos fundamentos de todas as áreas de informática.</p>
+                </div>
+
+                <!-- Idioma 1 -->
+                <div class="periodo-formacao right card">
+                    <h4>Inglês</h4>
+                    <p><strong>Nível:</strong> Intermediário</p>
+                    <p>Habilidade para comunicação técnica e leitura de documentação.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio">
+            <h2>Meus Projetos</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                
+                <!-- Projeto 1 -->
+                <div class="card">
+                    <h3>Projeto 1: Indisponível</h3>
+                    <p>Não possuo.</p>
+                    <a href="https://github.com/Jheni-Br" target="_blank" style="color: var(--cor-principal); text-decoration: none; font-weight: 600;">Ver no GitHub &raquo;</a>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="card">
+                    <h3>Projeto 2: Indisponível</h3>
+                    <p>Não possuo.</p>
+                    <a href="https://github.com/Jheni-Br" target="_blank" style="color: var(--cor-principal); text-decoration: none; font-weight: 600;">Ver no GitHub &raquo;</a>
+                </div>
+
+                <!-- Projeto 3 (Este Portfólio) -->
+                <div class="card">
+                    <h3>Projeto 3: Portfólio</h3>
+                    <p>Este próprio site!</p>
+                    <a href="https://github.com/Jheni-Br/portfolio" target="_blank" style="color: var(--cor-principal); text-decoration: none; font-weight: 600;">Ver o Código Fonte &raquo;</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <div class="card" style="max-width: 600px; margin: 0 auto;">
+                <p>Use o formulário abaixo para enviar uma mensagem.</p>
+                <p>Todos os campos são obrigatórios.</p>
+                <br>
+
+                <!-- Formulário com campos Nome, Email e Mensagem -->
+                <form id="form-contato" class="form-contato">
+                    
+                    <div>
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                        <p class="mensagem-erro" id="erro-nome"></p>
+                    </div>
+
+                    <div>
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                        <p class="mensagem-erro" id="erro-email"></p>
+                    </div>
+
+                    <div>
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" required></textarea>
+                        <p class="mensagem-erro" id="erro-mensagem"></p>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Modal de Confirmação (Simulação do envio) -->
+
+    <div id="modal-confirmacao" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar-modal" id="fechar-modal">&times;</span>
+            <h3 style="color: var(--cor-principal);">Mensagem enviada com sucesso!</h3>
+            <p id="modal-texto" style="margin-top: 1rem;">Em breve entrarei em contato.</p>
+            <p style="font-size: 0.8rem; margin-top: 1.5rem; color: #666;">(Isto é uma simulação de envio!)</p>
+        </div>
+    </div>
+
+
+    <!-- LINK PARA O ARQUIVO JAVASCRIPT EXTERNO -->
+    <script src="js\script.js"></script>
+</body>
+</html>

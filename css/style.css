@@ -1,0 +1,420 @@
+/* Estilos Globais e Variáveis de Tema */
+
+:root {
+    /* Modo Claro */
+    --cor-principal: #333333;
+    --cor-fundo: #FFFFFF;
+    --cor-texto: #111111;
+    --cor-fundo-card: #F8F8F8;
+    --cor-borda-card: #BBBBBB;
+    --cor-menu-fundo: #FFFFFF;
+    --cor-menu-texto: #111111;
+    --cor-botao-fundo: var(--cor-principal);
+    --cor-botao-texto: #FFFFFF;
+}
+
+.dark-mode {
+    /* Modo Escuro */
+    --cor-principal: #CCCCCC;
+    --cor-fundo: #000000;
+    --cor-texto: #EEEEEE;
+    --cor-fundo-card: #111111;
+    --cor-borda-card: #444444;
+    --cor-menu-fundo: #111111;
+    --cor-menu-texto: #EEEEEE;
+    --cor-botao-fundo: var(--cor-principal);
+    --cor-botao-texto: #111111;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navegação e Cabeçalho */
+.cabecalho {
+    background-color: var(--cor-menu-fundo);
+    border-bottom: 1px solid var(--cor-borda-card);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.container-menu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cor-principal);
+    text-decoration: none;
+}
+
+.menu-nav {
+    list-style: none;
+    display: flex;
+}
+
+.menu-nav li a {
+    color: var(--cor-menu-texto);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.menu-nav li a:hover {
+    background-color: var(--cor-principal);
+    color: var(--cor-botao-texto);
+}
+
+/* Botão para dispositivos móveis */
+.btn-menu-mobile {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--cor-principal);
+    cursor: pointer;
+}
+
+/* Botão do Tema */
+.btn-tema {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    border: 1px solid var(--cor-borda-card);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, border-color 0.3s;
+    margin-left: 1rem;
+}
+
+.btn-tema:hover {
+    background-color: var(--cor-borda-card);
+}
+
+/* Layout Principal e Seções */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    padding: 4rem 0 2rem;
+    min-height: 100vh;
+    scroll-margin-top: 60px;
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: var(--cor-principal);
+    margin-bottom: 2rem;
+    text-align: center;
+    border-bottom: 3px solid var(--cor-principal);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+    width: auto;
+    margin: 0 auto 2rem auto;
+    display: block;
+}
+
+/* Estilo de Card Genérico */
+.card {
+    background-color: var(--cor-fundo-card);
+    border: 1px solid var(--cor-borda-card);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos Específicos por Seção */
+
+/* Seção Sobre Mim */
+
+#sobre .perfil {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+#sobre .foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--cor-principal);
+}
+
+#sobre h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    color: var(--cor-texto);
+}
+
+/* Seção Formação */
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    background-color: var(--cor-principal);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -3px;
+}
+
+.periodo-formacao {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%;
+}
+
+.periodo-formacao::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    right: -17px;
+    background-color: var(--cor-fundo-card);
+    border: 4px solid var(--cor-principal);
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.left {
+    left: 0;
+}
+
+.right {
+    left: 50%;
+}
+
+.right::after {
+    left: -16px;
+}
+
+/* Formulário de Contato e Modal */
+
+.form-contato label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-contato input[type="text"],
+.form-contato input[type="email"],
+.form-contato textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--cor-borda-card);
+    border-radius: 8px;
+    background-color: var(--cor-fundo-card);
+    color: var(--cor-texto);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+    border-color: var(--cor-principal);
+    box-shadow: 0 0 0 2px rgba(51, 51, 51, 0.2);
+    outline: none;
+}
+
+.form-contato textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.btn-enviar {
+    background-color: var(--cor-principal);
+    color: var(--cor-botao-texto);
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: opacity 0.3s, transform 0.1s;
+}
+
+.btn-enviar:hover {
+    opacity: 0.8;
+}
+
+.btn-enviar:active {
+    transform: scale(0.98);
+}
+
+/* Mensagens de erro/sucesso */
+
+.mensagem-erro {
+    color: #CC0000;
+    font-size: 0.9rem;
+    margin-top: -1rem;
+    margin-bottom: 1rem;
+}
+
+/* Estilo da Caixa de Confirmação */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+    padding-top: 60px;
+}
+
+.modal-conteudo {
+    background-color: var(--cor-fundo-card);
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid var(--cor-borda-card);
+    width: 80%; 
+    max-width: 400px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.fechar-modal {
+    color: var(--cor-texto);
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.fechar-modal:hover,
+.fechar-modal:focus {
+    color: var(--cor-principal);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Responsividade (Media Queries) */
+
+/* Dispositivos Móveis */
+
+@media (max-width: 768px) {
+    .container-menu {
+        padding: 0 1rem;
+    }
+
+    /* Esconde o menu desktop e mostra o botão para dispositivos móveis */
+
+    .menu-nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: var(--cor-menu-fundo);
+        border-top: 1px solid var(--cor-borda-card);
+        padding: 1rem 0;
+    }
+
+    .menu-nav.aberto {
+        display: flex;
+    }
+
+    .menu-nav li a {
+        padding: 0.75rem 2rem;
+        display: block;
+        text-align: center;
+    }
+
+    .btn-menu-mobile {
+        display: block;
+    }
+
+    .logo {
+        margin-right: auto;
+    }
+
+    /* Seção Sobre Mim */
+
+    #sobre .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    /* Seção Formação */
+    
+    .timeline::after {
+        left: 31px;
+    }
+
+    .periodo-formacao {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+
+    .periodo-formacao::before {
+        left: 60px;
+        border: medium solid white;
+        border-width: 10px 0 10px 10px;
+        border-color: transparent transparent transparent white;
+    }
+
+    .left::after, .right::after {
+        left: 15px;
+    }
+
+    .right {
+        left: 0%;
+    }
+    
+    main {
+        padding: 1rem;
+    }
+
+    section {
+        padding: 2rem 0 1rem;
+    }
+
+}
